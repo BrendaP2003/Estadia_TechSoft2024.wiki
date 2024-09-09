@@ -106,16 +106,19 @@ El Patrón Fábrica es un patrón de diseño creacional que proporciona una inte
 # Ejemplo básico en C#:
 
 // Clase base
+
 public abstract class Producto {
     public abstract string ObtenerNombre();
 }
 
 // Subclase concreta
+
 public class ProductoConcreto : Producto {
     public override string ObtenerNombre() => "Soy un Producto Concreto";
 }
 
 // Fábrica
+
 public class Fabrica {
     public Producto CrearProducto() {
         return new ProductoConcreto();
@@ -123,6 +126,7 @@ public class Fabrica {
 }
 
 // Uso
+
 Fabrica fabrica = new Fabrica();
 Producto producto = fabrica.CrearProducto();
 Console.WriteLine(producto.ObtenerNombre());
