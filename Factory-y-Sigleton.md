@@ -1,5 +1,5 @@
 # Factory Method 
-### El Factory Method es otro patrón creacional, pero a diferencia del patrón Factory normal (fábrica simple), en el Factory Method se delega la responsabilidad de creación a subclases. Es decir, el Factory Method permite que las clases herederas decidan qué objeto concreto instanciar. Esto proporciona mayor flexibilidad y extensión, porque en lugar de tener una fábrica central que gestiona todo, cada subclase puede manejar sus propias creaciones.
+El Factory Method es otro patrón creacional, pero a diferencia del patrón Factory normal (fábrica simple), en el Factory Method se delega la responsabilidad de creación a subclases. Es decir, el Factory Method permite que las clases herederas decidan qué objeto concreto instanciar. Esto proporciona mayor flexibilidad y extensión, porque en lugar de tener una fábrica central que gestiona todo, cada subclase puede manejar sus propias creaciones.
 
 ## Propósito del Factory Method
 El objetivo del patrón Factory Method es permitir que las clases deleguen la creación de objetos a subclases, lo que te permite agregar nuevos tipos de objetos sin modificar las clases que ya existen. Esto favorece el principio de abierto/cerrado (Open/Closed Principle), ya que puedes añadir nuevas implementaciones sin tocar las clases existentes.
@@ -14,7 +14,7 @@ Creador Concreto (ConcreteCreator): Subclases del Creador, que implementan el Fa
 
 # El patrón Singleton 
 
-### El patrón Singleton es un patrón de diseño creacional que asegura que una clase solo tenga una única instancia y proporciona un punto de acceso global a esa instancia. Este patrón es útil en situaciones donde solo debe existir un único objeto de una clase, por ejemplo, un logger, un gestor de conexiones de base de datos, o un gestor de configuración global en una aplicación.
+ El patrón Singleton es un patrón de diseño creacional que asegura que una clase solo tenga una única instancia y proporciona un punto de acceso global a esa instancia. Este patrón es útil en situaciones donde solo debe existir un único objeto de una clase, por ejemplo, un logger, un gestor de conexiones de base de datos, o un gestor de configuración global en una aplicación.
 
 ## ¿Cuándo usar el patrón Singleton?
 Cuando necesitas que exista solo una instancia de una clase en todo el ciclo de vida de la aplicación.
