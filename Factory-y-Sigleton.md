@@ -7,10 +7,10 @@ El objetivo del patrón Factory Method es permitir que las clases deleguen la cr
 ## Estructura
 El patrón generalmente tiene:
 
-Producto (Product): Es una interfaz o clase abstracta que define el tipo de objetos que la fábrica creará.
-Creador (Creator): Una clase abstracta que declara el método de fábrica (FactoryMethod) que las subclases deben implementar.
-Producto Concreto (ConcreteProduct): Las clases que implementan la interfaz Producto.
-Creador Concreto (ConcreteCreator): Subclases del Creador, que implementan el Factory Method para instanciar los productos concretos.
+* Producto (Product): Es una interfaz o clase abstracta que define el tipo de objetos que la fábrica creará.
+* Creador (Creator): Una clase abstracta que declara el método de fábrica (FactoryMethod) que las subclases deben implementar.
+* Producto Concreto (ConcreteProduct): Las clases que implementan la interfaz Producto.
+* Creador Concreto (ConcreteCreator): Subclases del Creador, que implementan el Factory Method para instanciar los productos concretos.
 
 # El patrón Singleton 
 
